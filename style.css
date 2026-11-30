@@ -118,11 +118,11 @@ body {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  /* background: radial-gradient(90% 80% at center, transparent 45%, rgba(0, 0, 0, 1) 100%); */
+  background: radial-gradient(90% 80% at center, transparent 45%, rgba(0, 0, 0, 1) 100%);
   /* background: radial-gradient(90% 80% at center, transparent 40%, rgba(0, 0, 0, 1) 75%); */
   /* background: content-box radial-gradient(white, black); */
   /* background: radial-gradient(90% 80% at center, #e66465, #9198e5); */
-  background: content-box radial-gradient(crimson, skyblue);
+  /* background: content-box radial-gradient(crimson, skyblue); */
 }
 
 .clear-hint {
