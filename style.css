@@ -118,8 +118,8 @@ body {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  /* background: radial-gradient(90% 80% at center, transparent 45%, rgba(0, 0, 0, 0.75) 100%); */
-  background: content-box radial-gradient(white, black);
+  background: radial-gradient(90% 80% at center, transparent 45%, rgba(0, 0, 0, 0.95) 100%);
+  /* background: content-box radial-gradient(white, black); */
   /* background: radial-gradient(90% 80% at center, #e66465, #9198e5); */
 }
 
