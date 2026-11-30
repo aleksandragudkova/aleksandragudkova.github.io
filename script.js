@@ -10,7 +10,15 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
 
 const field = document.getElementById('asciiField');
 //const GLITCH_CHARS = '@#%&$*+=-:.?/\\|(){}[]<>01❤︎★✿';
-const GLITCH_CHARS = '🐒🐔🐧🐦🐥🐝🦄🐴🐗🐺🦇🦉🦅🦆🪱🐛🦋🐌🐞🐜🪰🪲🪳🦖🦎🐍🐢🦂🕸🕷🦗🦟🦕🐙🦑🦐🦞🦀🐡🐠🦓🐅🐊🦭🦈🐳🐬🦍🦧🦣🐘🦛🦏🐫🦒🐑🐏🐖🐎🐄🐂🐃🦬🦘🦙🐐🦌🐕🐩🦮🐕‍🦺🐈🐈‍⬛🕊🦩🦢🦜🦚🦤🦃🐓🪶🐇🦝🦨🦡🦫🦦🦥🐁🐀🌳🌲🎄🌵🐲🐉🐾🦔🐿🌴🪵🌱🌿☘️🍀🎍🪴🎋🪨🪸🐚🍄🪹🪺🍁🍂🍃🌾💐🌷🌹🥀🪷🌺🌸🌼🌗🌖🌕🌚🌜🌛🌝🌞🌻🌘🌑🌒🌓🌔🌙🌎🌍🌏🔥💥☄️⚡️✨🌟⭐️💫🪐🌪🌈☀️🌤⛅️🌥☁️🌦🌧💧💨🌬⛄️☃️❄️🌨🌩⛈💦🫧☔️☂️🌊🍏🍎🍐🍊🍋🍌🍉🍇🍓🍅🥝🥥🍍🥭🍑🍒🍈🫐🍆🥑🥦🥬🥒🌶🫑🌽🥕🥖🍞🥯🥐🍠🥔🧅🧄🫒🥨🧀🥚🍳🧈🥞🧇🥓🥩🥪🫓🍕🍟🍔🌭🦴🍖🍗🥙🧆🌮🌯🫔🥗🥘🫕🥫🦪🥟🍱🍣🍛🍲🍜🍝🫙🍤🍙🍚🍘🍥🥠🥮🍢🍡🍭🍮🎂🍰🧁🥧🍦🍨🍧🍬🍫🍿🍩🍪🌰🥜🫘🍯🧋🥤🧃🍵☕️🫖🍼🫗🥛🍶🍺🍻🥂🍷';
+const NATURE = [
+  '🌿','🍃','🌱','🌲','🌳','🍄','🌸','🌼','🌻','🌾','🍂','🍁',
+  '🌊','🔥','🌙','☀️','⭐','☁️','⚡','❄️','🪨','🐚','🦋','🐝','🐞','🐸','🐦','🐟',
+];
+const RANDOM = [
+  '👁️','💾','📼','🧿','🎲','🪩','🛸','🧊','🍒','🥒','🧀','📎',
+  '🔮','🪐','💿','🦴','🧲','🪄','🕳️','🫧',
+];
+const GLITCH_CHARS = [...NATURE, ...NATURE, ...RANDOM];   // nature is twice as likely as random
 const IDLE_CHAR = '·';
 const CELL = 25; // px, square-ish grid cell
 
@@ -31,7 +39,8 @@ function buildGrid() {
   field.style.setProperty('--cols', cols);
   field.style.gridTemplateColumns = `repeat(${cols}, ${CELL}px)`;
   field.style.gridAutoRows = `${CELL}px`;
-  field.style.fontSize = `${Math.round(CELL * 0.3)}px`;
+  //field.style.fontSize = `${Math.round(CELL * 0.3)}px`;
+  field.style.fontSize = `${Math.round(CELL * 0.6)}px`;
   field.style.lineHeight = `${CELL}px`;
 
   field.innerHTML = '';
