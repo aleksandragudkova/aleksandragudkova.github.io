@@ -40,7 +40,7 @@ const CONTENT = {
   ],
 
   eventsUpcoming: [
-    { date: "12.12", title: "Netzfest (<a href="https://nekula.mur.at/nf26/events/12-netzfest/" target="_blank" rel="noopener">link</a>)" },
+    // { date: "12.12", title: "Netzfest (<a href="https://nekula.mur.at/nf26/events/12-netzfest/" target="_blank" rel="noopener">link</a>)" },
     { date: "18 - 20.3.27", title: "Exhibition + performance — Forum Stadtpark, Graz" },
   ],
 
