@@ -9,16 +9,16 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
    ========================================================= */
 
 const field = document.getElementById('asciiField');
-//const GLITCH_CHARS = '@#%&$*+=-:.?/\\|(){}[]<>01❤︎★✿';
-const NATURE = [
-  '🌿','🍃','🌱','🌲','🌳','🍄','🌸','🌼','🌻','🌾','🍂','🍁',
-  '🌊','🔥','🌙','☀️','⭐','☁️','⚡','❄️','🪨','🐚','🦋','🐝','🐞','🐸','🐦','🐟',
-];
-const RANDOM = [
-  '👁️','💾','📼','🧿','🎲','🪩','🛸','🧊','🍒','🥒','🧀','📎',
-  '🔮','🪐','💿','🦴','🧲','🪄','🕳️','🫧',
-];
-const GLITCH_CHARS = [...NATURE, ...NATURE, ...RANDOM];   // nature is twice as likely as random
+const GLITCH_CHARS = '@#%&$*+=-:.?/\\|(){}[]<>01❤︎★✿';
+// const NATURE = [
+//   '🌿','🍃','🌱','🌲','🌳','🍄','🌸','🌼','🌻','🌾','🍂','🍁',
+//   '🌊','🔥','🌙','☀️','⭐','☁️','⚡','❄️','🪨','🐚','🦋','🐝','🐞','🐸','🐦','🐟',
+// ];
+// const RANDOM = [
+//   '👁️','💾','📼','🧿','🎲','🪩','🛸','🧊','🍒','🥒','🧀','📎',
+//   '🔮','🪐','💿','🦴','🧲','🪄','🕳️','🫧',
+// ];
+// const GLITCH_CHARS = [...NATURE, ...NATURE, ...RANDOM];   // nature is twice as likely as random
 const IDLE_CHAR = '·';
 const CELL = 25; // px, square-ish grid cell
 
@@ -93,7 +93,7 @@ function exciteCell(col, row, radius = 1) {
     for (let dx = -radius; dx <= radius; dx++) {
       const dist = Math.sqrt(dx * dx + dy * dy);
       if (dist > radius) continue;
-      if (dist > 0 && Math.random() < dist / (radius + 0.6)) continue;
+      if (dist > 0 && Math.random() < dist / (radius + 0.3)) continue;
 
       const c = col + dx;
       const r = row + dy;
