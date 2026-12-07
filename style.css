@@ -45,7 +45,7 @@
 
   --font-display: 'Inconsolata', monospace;
   --font-mono: 'Inconsolata', monospace;
-  --font-ascii: 'Noto Color Emoji';
+  /* --font-ascii: 'Noto Color Emoji'; */
   /* --font-body: 'IBM Plex Mono', monospace; */
   --font-body: 'Inconsolata', monospace;
 }
@@ -78,7 +78,7 @@ body {
   z-index: 0;
   display: grid;
   overflow: hidden;
-  font-family: var(--font-ascii);
+  font-family: var(--ink-dim);
   user-select: none;
   /* animation: flicker 7s infinite; */
 }
