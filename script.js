@@ -40,7 +40,7 @@ function buildGrid() {
   field.style.gridTemplateColumns = `repeat(${cols}, ${CELL}px)`;
   field.style.gridAutoRows = `${CELL}px`;
   //field.style.fontSize = `${Math.round(CELL * 0.3)}px`;
-  field.style.fontSize = `${Math.round(CELL * 0.6)}px`;
+  field.style.fontSize = `${Math.round(CELL * 0.3)}px`;
   field.style.lineHeight = `${CELL}px`;
 
   field.innerHTML = '';
@@ -93,7 +93,7 @@ function exciteCell(col, row, radius = 1) {
     for (let dx = -radius; dx <= radius; dx++) {
       const dist = Math.sqrt(dx * dx + dy * dy);
       if (dist > radius) continue;
-      if (dist > 0 && Math.random() < dist / (radius + 0.3)) continue;
+      if (dist > 0 && Math.random() < dist / (radius + 0.6)) continue;
 
       const c = col + dx;
       const r = row + dy;
