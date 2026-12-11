@@ -49,11 +49,11 @@
   /* --font-body: 'IBM Plex Mono', monospace; */
   /* --font-body: 'Inconsolata', monospace; */
 
-  --font-display: 'Bytesized', monospace;
-  --font-mono: 'Bytesized', monospace;
+  --font-display: 'Coral Pixels', monospace;
+  --font-mono: 'Coral Pixels', monospace;
   /* --font-ascii: 'Noto Color Emoji'; */
   /* --font-body: 'IBM Plex Mono', monospace; */
-  --font-body: 'Bytesized', monospace;
+  --font-body: 'Coral Pixels', monospace;
 }
 
 * { box-sizing: border-box; }
