@@ -7,7 +7,7 @@
   flex-direction: column;
   gap: 0.55rem;
   /* font-family: 'JetBrains Mono', monospace; */
-  font-family: 'Coral Pixels', monospace;
+  font-family: 'Special Elite', monospace;
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -50,11 +50,11 @@
   /* --font-body: 'IBM Plex Mono', monospace; */
   /* --font-body: 'Inconsolata', monospace; */
 
-  --font-display: 'Coral Pixels', monospace;
-  --font-mono: 'Coral Pixels', monospace;
+  --font-display: 'Special Elite', monospace;
+  --font-mono: 'Special Elite', monospace;
   /* --font-ascii: 'Noto Color Emoji'; */
   /* --font-body: 'IBM Plex Mono', monospace; */
-  --font-body: 'Coral Pixels', monospace;
+  --font-body: 'Special Elite', monospace;
 }
 
 * { box-sizing: border-box; }
