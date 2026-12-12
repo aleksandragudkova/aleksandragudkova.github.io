@@ -676,6 +676,7 @@ button:focus-visible {
   object-fit: cover;
   background: #111;
 }
+
 @media (max-width: 600px) { .hero { flex-wrap: wrap; } }
 
 .projects-note { margin: 0 0 1rem; font-family: var(--font-body); font-size: 0.8rem; color: var(--ink-dim); }
@@ -698,3 +699,18 @@ button:focus-visible {
 .side-nav { position: fixed; z-index: 5; }
 
 .scanlines { display: none; }
+
+
+
+:root.invert {
+  --bg: #ffffff;
+  --ink: #000000;
+  --ink-dim: #6b6b6b;
+  --signal: #000000;
+  --signal-2: #555555;
+  --line: rgba(0, 0, 0, 0.16);
+}
+
+:root.invert .vignette {
+  background: radial-gradient(ellipse at center, transparent 45%, rgba(255, 255, 255, 0.75) 100%);
+}
