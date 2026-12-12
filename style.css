@@ -38,7 +38,7 @@
 
 :root {
   --bg: #ffffff;
-  --ink: #000000;
+  --ink: #c5c5c5;
   --ink-dim: #8a8a8a;
   --signal: #ffffff;
   --signal-2: #9a9a9a;
@@ -702,7 +702,7 @@ button:focus-visible {
 
 
 
-:root {
+/* :root {
   --bg: #ffffff;
   --ink: #ffffff;
   --ink-dim: #8a8a8a;
@@ -713,4 +713,4 @@ button:focus-visible {
 
 :root.invert .vignette {
   background: radial-gradient(90% 80% at center, rgba(0, 0, 0, 1) 45%, transparent 100%);
-}
+} */
