@@ -4,6 +4,7 @@ const PAGES = [
   { href: "news.html",          label: "news" },
   { href: "projects.html",      label: "projects" },
   { href: "events.html",        label: "events" },
+  { href: "videos.html",        label: "photos" },
   { href: "photos.html",        label: "photos" },
   { href: "more-projects.html", label: "more on projects" },
 ];
@@ -12,7 +13,8 @@ const LINKS = [
   { href: "https://www.instagram.com/akovtak/", label: "instagram" },
   { href: "https://www.facebook.com/akovtak/",  label: "facebook" },
   { href: "https://soundcloud.com/akovtak",     label: "soundcloud" },
-  { href: "https://akovtak.bandcamp.com/album/obstsalat", label: "bandcamp" },
+  { href: "https://www.youtube.com/@nirvanished", label: "youtube" },
+  { href: "mailto:lksndr.cptn(at)gmail.com", label: "mail" },
 ];
 
 const stripExt = (s) => s.replace(/\.html$/, "");
