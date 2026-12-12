@@ -6,6 +6,7 @@ const PAGES = [
   { href: "videos.html",        label: "videos" },
   { href: "photos.html",        label: "photos" },
   { href: "more-projects.html", label: "more on projects" },
+  { href: "links.html", label: "links" },
 ];
 
 const LINKS = [
