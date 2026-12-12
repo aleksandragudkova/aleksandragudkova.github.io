@@ -21,6 +21,7 @@ const GLITCH_CHARS = '@#%&$*+=-:.?/\\|(){}[]<>01❤︎★✿';
 // const GLITCH_CHARS = [...NATURE, ...NATURE, ...RANDOM];   // nature is twice as likely as random
 const IDLE_CHAR = '·';
 const CELL = 25; // px, square-ish grid cell
+const lit = new Map(); 
 
 let cols = 0;
 let rows = 0;
@@ -31,6 +32,7 @@ function randomChar() {
 }
 
 function buildGrid() {
+   lit.clear();
   const width = window.innerWidth;
   const height = window.innerHeight;
   cols = Math.ceil(width / CELL);
@@ -65,27 +67,30 @@ window.addEventListener('resize', () => {
   resizeDebounce = setTimeout(buildGrid, 150);
 });
 
-function clearCellTimers(cell) {
-  cell.timers.forEach(clearTimeout);
-  cell.timers.length = 0;
-}
 
 function excite(index) {
   if (index < 0 || index >= cells.length) return;
-  const cell = cells[index];
-  clearCellTimers(cell);
+  const now = performance.now();
 
-  // quick stutter: a couple of character swaps before settling,
-  // then hold briefly, then let the CSS transition fade it out.
-  cell.el.textContent = randomChar();
-  cell.el.classList.add('active');
+  // already lit: only extend its time, no page work at all
+  const s = lit.get(index);
+  if (s) { s.until = now + 160 + Math.random() * 120; return; }
 
-  cell.timers.push(setTimeout(() => { cell.el.textContent = randomChar(); }, 25));
-  cell.timers.push(setTimeout(() => { cell.el.textContent = randomChar(); }, 25));
-  cell.timers.push(setTimeout(() => {
-    cell.el.classList.remove('active');
-  }, 120 + Math.random() * 120));
+  const el = cells[index].el;
+  el.textContent = randomChar();
+  el.classList.add('active');
+  lit.set(index, { until: now + 180 + Math.random() * 140, swapAt: now + 50, swapped: false });
 }
+
+function fadeLoop(now) {
+  for (const [index, s] of lit) {
+    const el = cells[index].el;
+    if (!s.swapped && now >= s.swapAt) { el.textContent = randomChar(); s.swapped = true; }   // one glitch flip
+    if (now >= s.until) { el.classList.remove('active'); lit.delete(index); }
+  }
+  requestAnimationFrame(fadeLoop);
+}
+requestAnimationFrame(fadeLoop);
 
 
 function exciteCell(col, row, radius = 1) {
@@ -143,10 +148,8 @@ if (!prefersReducedMotion) {
 
 /* click clears every currently-active cell immediately */
 window.addEventListener('pointerdown', () => {
-  cells.forEach((cell) => {
-    clearCellTimers(cell);
-    cell.el.classList.remove('active');
-  });
+  for (const index of lit.keys()) cells[index].el.classList.remove('active');
+  lit.clear();
 });
 
 /* ---------- glitch-burst on fast mouse movement (hero name) ---------- */
