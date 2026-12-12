@@ -49,11 +49,11 @@
   /* --font-body: 'IBM Plex Mono', monospace; */
   /* --font-body: 'Inconsolata', monospace; */
 
-  --font-display: 'East Sea Dokdo', monospace;
-  --font-mono: 'East Sea Dokdo', monospace;
+  --font-display: 'Tiny5', monospace;
+  --font-mono: 'Tiny5', monospace;
   /* --font-ascii: 'Noto Color Emoji'; */
   /* --font-body: 'IBM Plex Mono', monospace; */
-  --font-body: 'East Sea Dokdo', monospace;
+  --font-body: 'Tiny5', monospace;
 }
 
 * { box-sizing: border-box; }
