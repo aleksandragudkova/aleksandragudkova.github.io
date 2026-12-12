@@ -20,7 +20,7 @@ const GLITCH_CHARS = '@#%&$*+=-:.?/\\|(){}[]<>01❤︎★✿';
 // ];
 // const GLITCH_CHARS = [...NATURE, ...NATURE, ...RANDOM];   // nature is twice as likely as random
 const IDLE_CHAR = '·';
-const CELL = 25; // px, square-ish grid cell
+const CELL = 30; // px, square-ish grid cell
 const lit = new Map(); 
 
 let cols = 0;
@@ -74,7 +74,7 @@ function excite(index) {
 
   // already lit: only extend its time, no page work at all
   const s = lit.get(index);
-  if (s) { s.until = now + 160 + Math.random() * 120; return; }
+  if (s) { s.until = now + 180 + Math.random() * 140; return; }
 
   const el = cells[index].el;
   el.textContent = randomChar();
@@ -130,7 +130,7 @@ function onPointerMove(e) {
     for (let i = 1; i <= steps; i++) {
       const c = Math.round(prevCol + ((col - prevCol) * i) / steps);
       const r = Math.round(prevRow + ((row - prevRow) * i) / steps);
-      exciteCell(c, r, i === steps ? 1 : 0.5);   // full radius at the cursor, thin line behind it
+      exciteCell(c, r, i === steps ? 2 : 1);   // full radius at the cursor, thin line behind it
     }
 
     prevCol = col;
