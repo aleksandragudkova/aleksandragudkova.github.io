@@ -696,6 +696,7 @@ button:focus-visible {
 .detail-media .video { flex: 0 1 460px; margin-top: 0; }   /* reuses your .video player rules */
 
 .ascii-field { pointer-events: none; }
+.ascii-field { contain: layout paint; } 
 .side-nav { position: fixed; z-index: 5; }
 
 .scanlines { display: none; }
