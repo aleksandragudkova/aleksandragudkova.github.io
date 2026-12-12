@@ -130,7 +130,7 @@ function onPointerMove(e) {
     for (let i = 1; i <= steps; i++) {
       const c = Math.round(prevCol + ((col - prevCol) * i) / steps);
       const r = Math.round(prevRow + ((row - prevRow) * i) / steps);
-      exciteCell(c, r, i === steps ? 1 : 0.5);   // full radius at the cursor, thin line behind it
+      exciteCell(c, r, i === steps ? 1 : 0);   // full radius at the cursor, thin line behind it
     }
 
     prevCol = col;
