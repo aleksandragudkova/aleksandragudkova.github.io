@@ -1,10 +1,9 @@
 /* Edit PAGES and LINKS here. The nav and footer on every page come from this file. */
 const PAGES = [
   { href: "index.html",         label: "home" },
-  { href: "news.html",          label: "news" },
   { href: "projects.html",      label: "projects" },
   { href: "events.html",        label: "events" },
-  { href: "videos.html",        label: "photos" },
+  { href: "videos.html",        label: "videos" },
   { href: "photos.html",        label: "photos" },
   { href: "more-projects.html", label: "more on projects" },
 ];
