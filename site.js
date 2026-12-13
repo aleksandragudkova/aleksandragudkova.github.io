@@ -14,7 +14,7 @@ const LINKS = [
   { href: "https://www.facebook.com/akovtak/",  label: "facebook" },
   { href: "https://soundcloud.com/akovtak",     label: "soundcloud" },
   { href: "https://www.youtube.com/@nirvanished", label: "youtube" },
-  { href: "mailto:lksndr.cptn(at)gmail.com", label: "mail" },
+  { href: "mailto:lksndr.cptn♥gmail.com", label: "mail" },
 ];
 
 const stripExt = (s) => s.replace(/\.html$/, "");
