@@ -40,12 +40,12 @@ const CONTENT = {
   ],
 
   eventsUpcoming: [
-    { date: "12.12", title: 'Netzfest <a href="https://nekula.mur.at/nf26/events/12-netzfest/" target="_blank" rel="noopener">(event link↗)</a>' },
     { date: "18 - 20.3.27", title: "Exhibition + performance — Forum Stadtpark, Graz" },
   ],
 
   eventsByYear: {
     2026: [
+      { date: "12.12", title: 'Netzfest <a href="https://nekula.mur.at/nf26/events/12-netzfest/" target="_blank" rel="noopener">(event link↗)</a>' },
       { date: "28.6", title: "REZONE 5 — A4, Bratislava" },
       { date: "19.6", title: "KRAA — A4, Bratislava" },
       { date: "15.6", title: "chao — IEM, Graz" },
